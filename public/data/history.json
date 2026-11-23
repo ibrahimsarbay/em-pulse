@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-22T12:24:38.568Z",
-  "totalDays": 141,
+  "updatedAt": "2026-11-23T14:17:18.750Z",
+  "totalDays": 142,
   "raw": [
     {
       "date": "2026-07-04",
@@ -1411,6 +1411,16 @@
       "articleType": "meta-analysis",
       "doi": "10.1186/s13054-026-06471-2",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43058869/"
+    },
+    {
+      "date": "2026-11-23",
+      "pmid": "43058869",
+      "title": "Discordant evidence on corticosteroids in sepsis: a meta-research study.",
+      "journal": "Critical care (London, England)",
+      "score": 66,
+      "articleType": "meta-analysis",
+      "doi": "10.1186/s13054-026-06471-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43058869/"
     }
   ],
   "streaks": [
@@ -1423,8 +1433,8 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43058869/",
       "score": 69,
       "startDate": "2026-11-20",
-      "endDate": "2026-11-22",
-      "days": 3
+      "endDate": "2026-11-23",
+      "days": 4
     },
     {
       "pmid": "43053147",
