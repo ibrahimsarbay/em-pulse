@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-23T14:17:18.750Z",
-  "totalDays": 142,
+  "updatedAt": "2026-11-24T14:41:36.655Z",
+  "totalDays": 143,
   "raw": [
     {
       "date": "2026-07-04",
@@ -1421,9 +1421,31 @@
       "articleType": "meta-analysis",
       "doi": "10.1186/s13054-026-06471-2",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43058869/"
+    },
+    {
+      "date": "2026-11-24",
+      "pmid": "43074020",
+      "title": "The sepsis trial landscape: a domain-specific systematic review and meta-analysis of adult sepsis randomized controlled trials.",
+      "journal": "Critical care (London, England)",
+      "score": 69,
+      "articleType": "meta-analysis",
+      "doi": "10.1186/s13054-026-06393-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43074020/"
     }
   ],
   "streaks": [
+    {
+      "pmid": "43074020",
+      "title": "The sepsis trial landscape: a domain-specific systematic review and meta-analysis of adult sepsis randomized controlled trials.",
+      "journal": "Critical care (London, England)",
+      "articleType": "meta-analysis",
+      "doi": "10.1186/s13054-026-06393-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43074020/",
+      "score": 69,
+      "startDate": "2026-11-24",
+      "endDate": "2026-11-24",
+      "days": 1
+    },
     {
       "pmid": "43058869",
       "title": "Discordant evidence on corticosteroids in sepsis: a meta-research study.",
