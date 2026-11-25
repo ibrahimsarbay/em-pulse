@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-24T14:41:36.655Z",
-  "totalDays": 143,
+  "updatedAt": "2026-11-25T14:04:05.824Z",
+  "totalDays": 144,
   "raw": [
     {
       "date": "2026-07-04",
@@ -1431,9 +1431,31 @@
       "articleType": "meta-analysis",
       "doi": "10.1186/s13054-026-06393-z",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43074020/"
+    },
+    {
+      "date": "2026-11-25",
+      "pmid": "43078267",
+      "title": "Impact of Steroid-sparing Immunosuppressants on Lung Function and Mortality in Fibrotic Hypersensitivity Pneumonitis: A Systematic Review and Meta-analysis.",
+      "journal": "Chest",
+      "score": 69,
+      "articleType": "meta-analysis",
+      "doi": "10.1016/j.chest.2026.11.026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078267/"
     }
   ],
   "streaks": [
+    {
+      "pmid": "43078267",
+      "title": "Impact of Steroid-sparing Immunosuppressants on Lung Function and Mortality in Fibrotic Hypersensitivity Pneumonitis: A Systematic Review and Meta-analysis.",
+      "journal": "Chest",
+      "articleType": "meta-analysis",
+      "doi": "10.1016/j.chest.2026.11.026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078267/",
+      "score": 69,
+      "startDate": "2026-11-25",
+      "endDate": "2026-11-25",
+      "days": 1
+    },
     {
       "pmid": "43074020",
       "title": "The sepsis trial landscape: a domain-specific systematic review and meta-analysis of adult sepsis randomized controlled trials.",
