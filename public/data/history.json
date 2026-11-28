@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-27T13:39:27.486Z",
-  "totalDays": 146,
+  "updatedAt": "2026-11-28T12:49:50.306Z",
+  "totalDays": 147,
   "raw": [
     {
       "date": "2026-07-04",
@@ -1461,6 +1461,16 @@
       "articleType": "meta-analysis",
       "doi": "10.1016/j.chest.2026.11.026",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43078267/"
+    },
+    {
+      "date": "2026-11-28",
+      "pmid": "43078267",
+      "title": "Impact of Steroid-sparing Immunosuppressants on Lung Function and Mortality in Fibrotic Hypersensitivity Pneumonitis: A Systematic Review and Meta-analysis.",
+      "journal": "Chest",
+      "score": 66,
+      "articleType": "meta-analysis",
+      "doi": "10.1016/j.chest.2026.11.026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078267/"
     }
   ],
   "streaks": [
@@ -1473,8 +1483,8 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43078267/",
       "score": 69,
       "startDate": "2026-11-25",
-      "endDate": "2026-11-27",
-      "days": 3
+      "endDate": "2026-11-28",
+      "days": 4
     },
     {
       "pmid": "43074020",
