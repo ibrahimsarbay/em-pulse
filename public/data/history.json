@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T22:24:52.903Z",
-  "totalDays": 150,
+  "updatedAt": "2026-12-03T03:35:46.955Z",
+  "totalDays": 151,
   "raw": [
     {
       "date": "2026-07-04",
@@ -1501,9 +1501,31 @@
       "articleType": "meta-analysis",
       "doi": "10.1016/j.chest.2026.11.026",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43078267/"
+    },
+    {
+      "date": "2026-12-03",
+      "pmid": "43122375",
+      "title": "Systematic Review on AI-Based Outcome Prediction in Ischemic Stroke Following Thrombectomy Using CT Imaging.",
+      "journal": "Stroke",
+      "score": 66,
+      "articleType": "systematic-review",
+      "doi": "10.1161/STROKEAHA.126.057958",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122375/"
     }
   ],
   "streaks": [
+    {
+      "pmid": "43122375",
+      "title": "Systematic Review on AI-Based Outcome Prediction in Ischemic Stroke Following Thrombectomy Using CT Imaging.",
+      "journal": "Stroke",
+      "articleType": "systematic-review",
+      "doi": "10.1161/STROKEAHA.126.057958",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122375/",
+      "score": 66,
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-03",
+      "days": 1
+    },
     {
       "pmid": "43078267",
       "title": "Impact of Steroid-sparing Immunosuppressants on Lung Function and Mortality in Fibrotic Hypersensitivity Pneumonitis: A Systematic Review and Meta-analysis.",
