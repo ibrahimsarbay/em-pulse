@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T03:35:46.955Z",
-  "totalDays": 151,
+  "updatedAt": "2026-12-04T05:03:46.900Z",
+  "totalDays": 152,
   "raw": [
     {
       "date": "2026-07-04",
@@ -1511,9 +1511,31 @@
       "articleType": "systematic-review",
       "doi": "10.1161/STROKEAHA.126.057958",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43122375/"
+    },
+    {
+      "date": "2026-12-04",
+      "pmid": "43130529",
+      "title": "The 2026 American Association for Thoracic Surgery/The Society of Thoracic Surgeons (AATS/STS) Expert Consensus Document: Surgical Management of the Small Aortic Root and Annulus.",
+      "journal": "The Annals of thoracic surgery",
+      "score": 69,
+      "articleType": "guideline",
+      "doi": "10.1016/j.athoracsur.2026.11.001",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130529/"
     }
   ],
   "streaks": [
+    {
+      "pmid": "43130529",
+      "title": "The 2026 American Association for Thoracic Surgery/The Society of Thoracic Surgeons (AATS/STS) Expert Consensus Document: Surgical Management of the Small Aortic Root and Annulus.",
+      "journal": "The Annals of thoracic surgery",
+      "articleType": "guideline",
+      "doi": "10.1016/j.athoracsur.2026.11.001",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130529/",
+      "score": 69,
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "days": 1
+    },
     {
       "pmid": "43122375",
       "title": "Systematic Review on AI-Based Outcome Prediction in Ischemic Stroke Following Thrombectomy Using CT Imaging.",
