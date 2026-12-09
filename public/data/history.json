@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T15:20:06.709Z",
-  "totalDays": 156,
+  "updatedAt": "2026-12-09T17:45:36.645Z",
+  "totalDays": 157,
   "raw": [
     {
       "date": "2026-07-04",
@@ -1561,6 +1561,16 @@
       "articleType": "guideline",
       "doi": "10.1016/j.athoracsur.2026.11.001",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43130529/"
+    },
+    {
+      "date": "2026-12-09",
+      "pmid": "43130529",
+      "title": "The 2026 American Association for Thoracic Surgery/The Society of Thoracic Surgeons (AATS/STS) Expert Consensus Document: Surgical Management of the Small Aortic Root and Annulus.",
+      "journal": "The Annals of thoracic surgery",
+      "score": 64,
+      "articleType": "guideline",
+      "doi": "10.1016/j.athoracsur.2026.11.001",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130529/"
     }
   ],
   "streaks": [
@@ -1573,8 +1583,8 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43130529/",
       "score": 69,
       "startDate": "2026-12-04",
-      "endDate": "2026-12-08",
-      "days": 5
+      "endDate": "2026-12-09",
+      "days": 6
     },
     {
       "pmid": "43122375",
