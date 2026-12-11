@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T19:25:45.411Z",
-  "totalDays": 158,
+  "updatedAt": "2026-12-11T20:38:25.324Z",
+  "totalDays": 159,
   "raw": [
     {
       "date": "2026-07-04",
@@ -1581,9 +1581,31 @@
       "articleType": "guideline",
       "doi": "10.1016/j.athoracsur.2026.11.001",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43130529/"
+    },
+    {
+      "date": "2026-12-11",
+      "pmid": "43170458",
+      "title": "Nebulized Fentanyl for Acute Musculoskeletal Pain in Older Emergency Department Patients: A Randomized, Triple-Blind, Three-Dose Comparison Trial.",
+      "journal": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+      "score": 65,
+      "articleType": "rct",
+      "doi": "10.1111/acem.70453",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170458/"
     }
   ],
   "streaks": [
+    {
+      "pmid": "43170458",
+      "title": "Nebulized Fentanyl for Acute Musculoskeletal Pain in Older Emergency Department Patients: A Randomized, Triple-Blind, Three-Dose Comparison Trial.",
+      "journal": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+      "articleType": "rct",
+      "doi": "10.1111/acem.70453",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170458/",
+      "score": 65,
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-11",
+      "days": 1
+    },
     {
       "pmid": "43130529",
       "title": "The 2026 American Association for Thoracic Surgery/The Society of Thoracic Surgeons (AATS/STS) Expert Consensus Document: Surgical Management of the Small Aortic Root and Annulus.",
