@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T18:56:38.401Z",
-  "totalDays": 161,
+  "updatedAt": "2026-12-14T20:37:31.382Z",
+  "totalDays": 162,
   "raw": [
     {
       "date": "2026-07-04",
@@ -1611,6 +1611,16 @@
       "articleType": "rct",
       "doi": "10.1111/acem.70453",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43170458/"
+    },
+    {
+      "date": "2026-12-14",
+      "pmid": "43170458",
+      "title": "Nebulized Fentanyl for Acute Musculoskeletal Pain in Older Emergency Department Patients: A Randomized, Triple-Blind, Three-Dose Comparison Trial.",
+      "journal": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+      "score": 62,
+      "articleType": "rct",
+      "doi": "10.1111/acem.70453",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170458/"
     }
   ],
   "streaks": [
@@ -1623,8 +1633,8 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43170458/",
       "score": 65,
       "startDate": "2026-12-11",
-      "endDate": "2026-12-13",
-      "days": 3
+      "endDate": "2026-12-14",
+      "days": 4
     },
     {
       "pmid": "43130529",
