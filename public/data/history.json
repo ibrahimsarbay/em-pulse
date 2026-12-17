@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T15:14:22.083Z",
-  "totalDays": 163,
+  "updatedAt": "2026-12-17T10:52:04.906Z",
+  "totalDays": 164,
   "raw": [
     {
       "date": "2026-07-04",
@@ -1631,9 +1631,31 @@
       "articleType": "rct",
       "doi": "10.1111/acem.70453",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43170458/"
+    },
+    {
+      "date": "2026-12-17",
+      "pmid": "43197709",
+      "title": "Predictive performance and external validity of venous thromboembolism risk stratification tools in trauma: A systematic review and meta-analysis.",
+      "journal": "The journal of trauma and acute care surgery",
+      "score": 69,
+      "articleType": "meta-analysis",
+      "doi": "10.1097/TA.0000000000005235",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197709/"
     }
   ],
   "streaks": [
+    {
+      "pmid": "43197709",
+      "title": "Predictive performance and external validity of venous thromboembolism risk stratification tools in trauma: A systematic review and meta-analysis.",
+      "journal": "The journal of trauma and acute care surgery",
+      "articleType": "meta-analysis",
+      "doi": "10.1097/TA.0000000000005235",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197709/",
+      "score": 69,
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-17",
+      "days": 1
+    },
     {
       "pmid": "43170458",
       "title": "Nebulized Fentanyl for Acute Musculoskeletal Pain in Older Emergency Department Patients: A Randomized, Triple-Blind, Three-Dose Comparison Trial.",
