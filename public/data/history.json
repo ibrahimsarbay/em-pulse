@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T21:35:34.755Z",
-  "totalDays": 165,
+  "updatedAt": "2026-12-19T09:56:10.152Z",
+  "totalDays": 166,
   "raw": [
     {
       "date": "2026-07-04",
@@ -1651,6 +1651,16 @@
       "articleType": "meta-analysis",
       "doi": "10.1097/TA.0000000000005235",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43197709/"
+    },
+    {
+      "date": "2026-12-19",
+      "pmid": "43197709",
+      "title": "Predictive performance and external validity of venous thromboembolism risk stratification tools in trauma: A systematic review and meta-analysis.",
+      "journal": "The journal of trauma and acute care surgery",
+      "score": 67,
+      "articleType": "meta-analysis",
+      "doi": "10.1097/TA.0000000000005235",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197709/"
     }
   ],
   "streaks": [
@@ -1663,8 +1673,8 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43197709/",
       "score": 69,
       "startDate": "2026-12-17",
-      "endDate": "2026-12-18",
-      "days": 2
+      "endDate": "2026-12-19",
+      "days": 3
     },
     {
       "pmid": "43170458",
