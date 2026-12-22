@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T11:39:14.466Z",
-  "totalDays": 168,
+  "updatedAt": "2026-12-22T11:15:08.327Z",
+  "totalDays": 169,
   "raw": [
     {
       "date": "2026-07-04",
@@ -1681,9 +1681,31 @@
       "articleType": "meta-analysis",
       "doi": "10.1097/TA.0000000000005235",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43197709/"
+    },
+    {
+      "date": "2026-12-22",
+      "pmid": "43224421",
+      "title": "What is the impact of mechanical circulatory support on outcomes in post-infarction ventricular septal rupture with cardiogenic shock? A systematic review.",
+      "journal": "Critical care (London, England)",
+      "score": 66,
+      "articleType": "systematic-review",
+      "doi": "10.1186/s13054-026-06339-5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224421/"
     }
   ],
   "streaks": [
+    {
+      "pmid": "43224421",
+      "title": "What is the impact of mechanical circulatory support on outcomes in post-infarction ventricular septal rupture with cardiogenic shock? A systematic review.",
+      "journal": "Critical care (London, England)",
+      "articleType": "systematic-review",
+      "doi": "10.1186/s13054-026-06339-5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224421/",
+      "score": 66,
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-22",
+      "days": 1
+    },
     {
       "pmid": "43197709",
       "title": "Predictive performance and external validity of venous thromboembolism risk stratification tools in trauma: A systematic review and meta-analysis.",
