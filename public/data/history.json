@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T11:15:08.327Z",
-  "totalDays": 169,
+  "updatedAt": "2026-12-23T11:18:46.973Z",
+  "totalDays": 170,
   "raw": [
     {
       "date": "2026-07-04",
@@ -1691,9 +1691,31 @@
       "articleType": "systematic-review",
       "doi": "10.1186/s13054-026-06339-5",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43224421/"
+    },
+    {
+      "date": "2026-12-23",
+      "pmid": "43228259",
+      "title": "Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy: An American College of Chest Physicians Clinical Practice Guideline.",
+      "journal": "Chest",
+      "score": 74,
+      "articleType": "guideline",
+      "doi": "10.1016/j.chest.2026.11.048",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228259/"
     }
   ],
   "streaks": [
+    {
+      "pmid": "43228259",
+      "title": "Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy: An American College of Chest Physicians Clinical Practice Guideline.",
+      "journal": "Chest",
+      "articleType": "guideline",
+      "doi": "10.1016/j.chest.2026.11.048",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228259/",
+      "score": 74,
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "days": 1
+    },
     {
       "pmid": "43224421",
       "title": "What is the impact of mechanical circulatory support on outcomes in post-infarction ventricular septal rupture with cardiogenic shock? A systematic review.",
