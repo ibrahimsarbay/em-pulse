@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T10:10:54.597Z",
-  "totalDays": 175,
+  "updatedAt": "2026-12-29T12:12:29.138Z",
+  "totalDays": 176,
   "raw": [
     {
       "date": "2026-07-04",
@@ -1751,6 +1751,16 @@
       "articleType": "guideline",
       "doi": "10.1016/j.chest.2026.11.048",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43228259/"
+    },
+    {
+      "date": "2026-12-29",
+      "pmid": "43228259",
+      "title": "Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy: An American College of Chest Physicians Clinical Practice Guideline.",
+      "journal": "Chest",
+      "score": 68,
+      "articleType": "guideline",
+      "doi": "10.1016/j.chest.2026.11.048",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228259/"
     }
   ],
   "streaks": [
@@ -1763,8 +1773,8 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43228259/",
       "score": 74,
       "startDate": "2026-12-23",
-      "endDate": "2026-12-28",
-      "days": 6
+      "endDate": "2026-12-29",
+      "days": 7
     },
     {
       "pmid": "43224421",
