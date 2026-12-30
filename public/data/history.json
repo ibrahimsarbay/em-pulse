@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T12:12:29.138Z",
-  "totalDays": 176,
+  "updatedAt": "2026-12-30T11:41:28.597Z",
+  "totalDays": 177,
   "raw": [
     {
       "date": "2026-07-04",
@@ -1761,9 +1761,31 @@
       "articleType": "guideline",
       "doi": "10.1016/j.chest.2026.11.048",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43228259/"
+    },
+    {
+      "date": "2026-12-30",
+      "pmid": "43252786",
+      "title": "Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial.",
+      "journal": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+      "score": 64,
+      "articleType": "rct",
+      "doi": "10.1111/acem.70461",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252786/"
     }
   ],
   "streaks": [
+    {
+      "pmid": "43252786",
+      "title": "Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial.",
+      "journal": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+      "articleType": "rct",
+      "doi": "10.1111/acem.70461",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252786/",
+      "score": 64,
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "days": 1
+    },
     {
       "pmid": "43228259",
       "title": "Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy: An American College of Chest Physicians Clinical Practice Guideline.",
