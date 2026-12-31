@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T11:41:28.597Z",
-  "totalDays": 177,
+  "updatedAt": "2026-12-31T12:02:57.913Z",
+  "totalDays": 178,
   "raw": [
     {
       "date": "2026-07-04",
@@ -1771,6 +1771,16 @@
       "articleType": "rct",
       "doi": "10.1111/acem.70461",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43252786/"
+    },
+    {
+      "date": "2026-12-31",
+      "pmid": "43252786",
+      "title": "Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial.",
+      "journal": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+      "score": 63,
+      "articleType": "rct",
+      "doi": "10.1111/acem.70461",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252786/"
     }
   ],
   "streaks": [
@@ -1783,8 +1793,8 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43252786/",
       "score": 64,
       "startDate": "2026-12-30",
-      "endDate": "2026-12-30",
-      "days": 1
+      "endDate": "2026-12-31",
+      "days": 2
     },
     {
       "pmid": "43228259",
